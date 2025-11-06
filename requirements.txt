@@ -1,0 +1,6 @@
+jaseci>=0.9.0
+python-dotenv
+tree-sitter
+tree-sitter-python
+openai
+graphviz
